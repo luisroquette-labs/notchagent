@@ -75,18 +75,19 @@ Free. No account. Pick a path — none of these ask for a contact form.
 - **Homebrew (3.7.1):**
 
 ```bash
-brew install --cask --no-quarantine luisroquette-labs/tap/notchagent
+brew install --cask luisroquette-labs/tap/notchagent
 ```
 
 On some Homebrew versions the cask also needs `brew trust --cask luisroquette-labs/tap/notchagent` before that install.
 
-- **Product Hunt landing (English):** [notchagent.app/producthunt](https://notchagent.app/producthunt). The page source is [`docs/producthunt/`](docs/producthunt/index.html). GitHub Pages also serves it at `https://luisroquette-labs.github.io/notchagent/producthunt/` until that path is on the site.
+- **Official site (English):** [notchagent.app](https://notchagent.app/)
+- **Português do Brasil:** [notchagent.app/pt-br](https://notchagent.app/pt-br)
+- **Quota guides:** [Check Claude Code and Codex limits](https://notchagent.app/guides/claude-code-codex-usage-limits-mac) · [Track Codex usage on a Mac](https://notchagent.app/guides/codex-usage-tracker-mac)
 
-The Portuguese homepage at [notchagent.app](https://notchagent.app) still opens a contact form before download. The DMG, Homebrew command, and `/producthunt` page do not.
 
 The source code is available under the [MIT License](LICENSE).
 
-**Build from source** (Xcode 15+ / Swift 6 toolchain):
+**Build from source** (Swift 6 toolchain, such as Xcode 16 or later):
 
 ```bash
 git clone https://github.com/luisroquette-labs/notchagent.git && cd notchagent
